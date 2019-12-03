@@ -12,3 +12,6 @@ Welcome to the Lokaverkefni_Leikjaforritun wiki!
 
 ## Video af leiknum
 [https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be](https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be)
+
+## link af leiknum (WebGl)
+[https://odinnben.github.io/Lokaverkefni_Leikjaforritun/](https://odinnben.github.io/Lokaverkefni_Leikjaforritun/)
