@@ -9,3 +9,6 @@ Welcome to the Lokaverkefni_Leikjaforritun wiki!
 ## Heimildir
 [https://www.youtube.com/user/Brackeys](https://www.youtube.com/user/Brackeys)
 ### hann hjalpaði mikið horfði morg video fra honum til að setja upp leikinn
+
+## Video af leiknum
+[https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be](https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be)
