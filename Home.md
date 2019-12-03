@@ -10,6 +10,11 @@ Welcome to the Lokaverkefni_Leikjaforritun wiki!
 [https://www.youtube.com/user/Brackeys](https://www.youtube.com/user/Brackeys)
 ### hann hjalpaði mikið horfði morg video fra honum til að setja upp leikinn
 
+`[Sunnyland](https://assetstore.unity.com/packages/2d/characters/sunny-land-103349)`
+[TextMeshPro](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126)
+
+[AI](https://arongranberg.com/astar/)
+
 ## Video af leiknum
 [https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be](https://www.youtube.com/watch?v=Y5SwFz30rZo&feature=youtu.be)
 
